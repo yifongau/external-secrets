@@ -19,7 +19,7 @@
       
       
       <link rel="icon" href="../../pictures/eso-round-logo.svg">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.1">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
     
     
       
@@ -2450,6 +2450,8 @@
       
         
       
+        
+      
     
     
     
@@ -2644,55 +2646,55 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#tldr-for-v1beta1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tl;dr: for v1beta1
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tldr-for-finalizers-on-namespaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tl;dr: for finalizers on namespaces
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tldr-for-the-rbac-of-your-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tl;dr: for the RBAC of your users
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1beta1-removal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v1beta1 removal
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1beta1 removal">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#history-of-v1beta1" class="md-nav__link">
     <span class="md-ellipsis">
       
         History of v1beta1
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#which-case-applies-to-you" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Which case applies to you
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#if-you-were-still-serving-v1beta1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        If you were still serving v1beta1
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="If you were still serving v1beta1">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#what-happens-when-you-upgrade-to-30" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What happens when you upgrade to 3.0
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#what-to-do-before-you-upgrade" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What to do before you upgrade
       
     </span>
   </a>
@@ -2705,6 +2707,57 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#which-case-applies-to-you" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which case applies to you
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Which case applies to you">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#if-you-were-still-serving-v1beta1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If you were still serving v1beta1
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="If you were still serving v1beta1">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-when-you-upgrade-to-30-on-this-v1beta1-case" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens when you upgrade to 3.0 on this v1beta1 case
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-to-do-before-you-upgrade-in-this-case" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What to do before you upgrade in this case
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#if-you-were-not-serving-v1beta1-but-etcd-still-holds-v1beta1-objects" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -2717,10 +2770,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#what-happens-when-you-upgrade-to-30_1" class="md-nav__link">
+  <a href="#what-happens-when-you-upgrade-to-30-in-this-case" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What happens when you upgrade to 3.0
+        What happens when you upgrade to 3.0 in this case
       
     </span>
   </a>
@@ -2743,6 +2796,227 @@
     <span class="md-ellipsis">
       
         Migrate the stored objects
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tls-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TLS changes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TLS changes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#which-connections-are-affected" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which connections are affected?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#minimum-tls-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Minimum TLS version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#helm-installations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Helm installations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#manifests-and-cli-installations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manifests and CLI installations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cipher-suites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cipher suites
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#curve-preferences-and-go-integrations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Curve preferences and Go integrations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#provider-client-tls-defaults" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Provider client TLS defaults
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upgrade checklist
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#clusterexternalsecret-finalizers-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ClusterExternalSecret finalizers changes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ClusterExternalSecret finalizers changes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What changes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cleanup-finalizers-explained" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cleanup finalizers explained
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rbac-changes-for-your-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RBAC changes for your users
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="RBAC changes for your users">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-when-you-upgrade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens when you upgrade
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#find-out-who-is-affected" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Find out who is affected
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#grant-access-again" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Grant access again
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scoped-installs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scoped installs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#check-after-you-upgrade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check after you upgrade
       
     </span>
   </a>
@@ -2834,6 +3108,34 @@
     
   
     Disable Cluster Features
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../preserve-crds-on-helm-uninstall/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Preserving CRDs on Helm Uninstall
   
 
     
@@ -5182,55 +5484,55 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
+  <a href="#tldr-for-v1beta1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tl;dr: for v1beta1
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tldr-for-finalizers-on-namespaces" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tl;dr: for finalizers on namespaces
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tldr-for-the-rbac-of-your-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        tl;dr: for the RBAC of your users
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#v1beta1-removal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        v1beta1 removal
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="v1beta1 removal">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
   <a href="#history-of-v1beta1" class="md-nav__link">
     <span class="md-ellipsis">
       
         History of v1beta1
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#which-case-applies-to-you" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        Which case applies to you
-      
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#if-you-were-still-serving-v1beta1" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        If you were still serving v1beta1
-      
-    </span>
-  </a>
-  
-    <nav class="md-nav" aria-label="If you were still serving v1beta1">
-      <ul class="md-nav__list">
-        
-          <li class="md-nav__item">
-  <a href="#what-happens-when-you-upgrade-to-30" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What happens when you upgrade to 3.0
-      
-    </span>
-  </a>
-  
-</li>
-        
-          <li class="md-nav__item">
-  <a href="#what-to-do-before-you-upgrade" class="md-nav__link">
-    <span class="md-ellipsis">
-      
-        What to do before you upgrade
       
     </span>
   </a>
@@ -5243,6 +5545,57 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#which-case-applies-to-you" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which case applies to you
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Which case applies to you">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#if-you-were-still-serving-v1beta1" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        If you were still serving v1beta1
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="If you were still serving v1beta1">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-when-you-upgrade-to-30-on-this-v1beta1-case" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens when you upgrade to 3.0 on this v1beta1 case
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#what-to-do-before-you-upgrade-in-this-case" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What to do before you upgrade in this case
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+        
+          <li class="md-nav__item">
   <a href="#if-you-were-not-serving-v1beta1-but-etcd-still-holds-v1beta1-objects" class="md-nav__link">
     <span class="md-ellipsis">
       
@@ -5255,10 +5608,10 @@
       <ul class="md-nav__list">
         
           <li class="md-nav__item">
-  <a href="#what-happens-when-you-upgrade-to-30_1" class="md-nav__link">
+  <a href="#what-happens-when-you-upgrade-to-30-in-this-case" class="md-nav__link">
     <span class="md-ellipsis">
       
-        What happens when you upgrade to 3.0
+        What happens when you upgrade to 3.0 in this case
       
     </span>
   </a>
@@ -5291,6 +5644,227 @@
     </nav>
   
 </li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#tls-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        TLS changes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="TLS changes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#which-connections-are-affected" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Which connections are affected?
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#minimum-tls-version" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Minimum TLS version
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#helm-installations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Helm installations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#manifests-and-cli-installations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Manifests and CLI installations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cipher-suites" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cipher suites
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#curve-preferences-and-go-integrations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Curve preferences and Go integrations
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#provider-client-tls-defaults" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Provider client TLS defaults
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#upgrade-checklist" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Upgrade checklist
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#clusterexternalsecret-finalizers-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        ClusterExternalSecret finalizers changes
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="ClusterExternalSecret finalizers changes">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-changes" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What changes
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#cleanup-finalizers-explained" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Cleanup finalizers explained
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#rbac-changes-for-your-users" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        RBAC changes for your users
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="RBAC changes for your users">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#what-happens-when-you-upgrade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        What happens when you upgrade
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#find-out-who-is-affected" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Find out who is affected
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#grant-access-again" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Grant access again
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#scoped-installs" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Scoped installs
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#check-after-you-upgrade" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Check after you upgrade
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
       
     </ul>
   
@@ -5313,8 +5887,15 @@
 
 
 <h1 id="migration-guide-for-30-release">Migration guide for 3.0 release</h1>
-<p>Release 3.0 removes the <code>external-secrets.io/v1beta1</code> API version from the <code>ExternalSecret</code>, <code>ClusterExternalSecret</code>, <code>SecretStore</code> and <code>ClusterSecretStore</code> CRDs. <code>v1</code> is the only version left for these kinds. The Go package <code>apis/externalsecrets/v1beta1</code> is removed with it. So is the Helm value <code>crds.unsafeServeV1Beta1</code>: the 3.0 chart fails to install while that value is still <code>true</code>.</p>
-<p>Up to 2.x the CRDs still listed <code>v1beta1</code>, so the Kubernetes API server could read objects that etcd holds in that version. With the 3.0 CRDs it cannot. Check every cluster <strong>before</strong> you upgrade:</p>
+<p>Big items are:</p>
+<ul>
+<li>Removal of v1beta1</li>
+<li>Removal of finalizers on namespaces</li>
+<li>Changes in TLS settings. Check the <a href="#tls-changes">TLS changes</a> before you upgrade.</li>
+<li>The Kubernetes <code>edit</code> and <code>admin</code> roles lose write access to stores and generators. Check the <a href="#rbac-changes-for-your-users">RBAC changes</a> before you upgrade.</li>
+</ul>
+<h2 id="tldr-for-v1beta1">tl;dr: for v1beta1</h2>
+<p>Check every cluster <strong>before</strong> you upgrade:</p>
 <ol>
 <li><a href="#which-case-applies-to-you">Find out which case applies to you</a>.</li>
 <li>If <code>v1beta1</code> is still served, <a href="#if-you-were-still-serving-v1beta1">move every client to <code>v1</code></a> and remove <code>crds.unsafeServeV1Beta1</code> from your values.</li>
@@ -5322,7 +5903,17 @@
 <li>Upgrade to 3.0.</li>
 </ol>
 <p>Steps 2 and 3 are done on your current 2.x release.</p>
-<h2 id="history-of-v1beta1">History of v1beta1</h2>
+<h2 id="tldr-for-finalizers-on-namespaces">tl;dr: for finalizers on namespaces</h2>
+<p>If your ESO controller processes <code>ClusterExternalSecret</code>s (<code>processClusterExternalSecret</code> to true and <code>scopedRBAC</code> to false, which are the defaults), you have nothing to do: We automatically clean up the finalizers.
+Otherwise nothing is cleaned up, you have to cleanup manually. See also <a href="#cleanup-finalizers-explained">cleanup-finalizers-explained</a>.</p>
+<h2 id="tldr-for-the-rbac-of-your-users">tl;dr: for the RBAC of your users</h2>
+<p>The Kubernetes <code>edit</code> and <code>admin</code> roles keep write access to <code>ExternalSecret</code> and <code>PushSecret</code> only.
+If a user or a tool with one of these roles also writes <code>SecretStore</code>s or generators, it is denied after the upgrade: <a href="#grant-access-again">grant it access again</a> before you upgrade.</p>
+<h2 id="v1beta1-removal">v1beta1 removal</h2>
+<h3 id="history-of-v1beta1">History of v1beta1</h3>
+<p>Release 3.0 finally removes the <code>external-secrets.io/v1beta1</code> API version from the <code>ExternalSecret</code>, <code>ClusterExternalSecret</code>, <code>SecretStore</code> and <code>ClusterSecretStore</code> CRDs.
+<code>v1</code> is the only version left for these kinds. The Go package <code>apis/externalsecrets/v1beta1</code> is removed with it.
+So is the Helm value <code>crds.unsafeServeV1Beta1</code>: the 3.0 chart fails to install while that value is still <code>true</code>.</p>
 <table>
 <thead>
 <tr>
@@ -5345,7 +5936,7 @@
 </tr>
 <tr>
 <td>3.0</td>
-<td><code>v1beta1</code> and <code>crds.unsafeServeV1Beta1</code> are removed. The chart fails to install while the value is still <code>true</code>.</td>
+<td><code>v1beta1</code> and <code>crds.unsafeServeV1Beta1</code> are removed.</td>
 </tr>
 </tbody>
 </table>
@@ -5385,9 +5976,9 @@
 </tbody>
 </table>
 <p>Both cases can apply to the same cluster. <code>v1</code> must have <code>storage=true</code>: if it does not, you run a release older than v0.16.0 and must upgrade to 2.x first.</p>
-<h2 id="if-you-were-still-serving-v1beta1">If you were still serving v1beta1</h2>
+<h3 id="if-you-were-still-serving-v1beta1">If you were still serving v1beta1</h3>
 <p>This is your case if you installed the chart with <code>crds.unsafeServeV1Beta1: true</code>.</p>
-<h3 id="what-happens-when-you-upgrade-to-30">What happens when you upgrade to 3.0</h3>
+<h4 id="what-happens-when-you-upgrade-to-30-on-this-v1beta1-case">What happens when you upgrade to 3.0 on this v1beta1 case</h4>
 <p>The chart refuses to install while <code>crds.unsafeServeV1Beta1</code> is <code>true</code>. Helm stops before anything is applied:</p>
 <div class="highlight"><pre><span></span><code>Error: UPGRADE FAILED: execution error at (external-secrets/templates/deployment.yaml:1:4): crds.unsafeServeV1Beta1 was removed in 3.0: v1beta1 can no longer be served. Remove this value and read https://external-secrets.io/latest/guides/migration-3.0/ before upgrading.
 </code></pre></div>
@@ -5407,7 +5998,7 @@ ensure CRDs are installed first
 </code></pre></div>
 </li>
 </ul>
-<h3 id="what-to-do-before-you-upgrade">What to do before you upgrade</h3>
+<h4 id="what-to-do-before-you-upgrade-in-this-case">What to do before you upgrade in this case</h4>
 <ol>
 <li>
 <p>Find what still uses <code>v1beta1</code>.</p>
@@ -5435,10 +6026,10 @@ ensure CRDs are installed first
 </ol>
 <p>If a Helm release is already stuck after the upgrade, follow the Helm documentation on <a href="https://helm.sh/docs/topics/kubernetes_apis/#updating-api-versions-of-a-release-manifest">updating API versions of a release manifest</a>.</p>
 <p>Then continue with the next section: a cluster that served <code>v1beta1</code> usually lists it in <code>status.storedVersions</code> too.</p>
-<h2 id="if-you-were-not-serving-v1beta1-but-etcd-still-holds-v1beta1-objects">If you were not serving v1beta1, but etcd still holds v1beta1 objects</h2>
+<h3 id="if-you-were-not-serving-v1beta1-but-etcd-still-holds-v1beta1-objects">If you were not serving v1beta1, but etcd still holds v1beta1 objects</h3>
 <p>Kubernetes persists an object in the version that was the storage version at the time of its last write. Before v0.16.0 that was <code>v1beta1</code>. An object that was not written since is still held in etcd as <code>v1beta1</code>, although the API returns it as <code>v1</code>.</p>
 <p>For each CRD, the API server records the versions that etcd may hold in <code>status.storedVersions</code>. It never removes an entry on its own. A cluster first installed before v0.16.0 therefore lists <code>v1beta1</code> until someone removes it, whether such objects are left or not.</p>
-<h3 id="what-happens-when-you-upgrade-to-30_1">What happens when you upgrade to 3.0</h3>
+<h4 id="what-happens-when-you-upgrade-to-30-in-this-case">What happens when you upgrade to 3.0 in this case</h4>
 <p>The API server refuses a CRD that drops a version listed in <code>status.storedVersions</code>:</p>
 <div class="highlight"><pre><span></span><code>The CustomResourceDefinition &quot;externalsecrets.external-secrets.io&quot; is invalid: status.storedVersions[0]: Invalid value: &quot;v1beta1&quot;: missing from spec.versions; v1beta1 was previously a storage version, and must remain in spec.versions until a storage migration ensures no data remains persisted in v1beta1 and removes v1beta1 from status.storedVersions
 </code></pre></div>
@@ -5456,7 +6047,7 @@ ensure CRDs are installed first
 </code></pre></div>
 <p>One such object is enough to fail every list of that kind, which the controller depends on. Such objects can not be deleted either. If this happened to you, apply the 2.x CRDs again: the objects become readable again. Then migrate the stored objects.</p>
 </div>
-<h3 id="check-for-remnants">Check for remnants</h3>
+<h4 id="check-for-remnants">Check for remnants</h4>
 <p><code>status.storedVersions</code> tells you that <code>v1beta1</code> objects <strong>may</strong> be left, not which ones: the Kubernetes API returns every object as <code>v1</code>. Only etcd shows the persisted version.</p>
 <p>If you can reach etcd, count the objects per persisted version:</p>
 <div class="highlight"><pre><span></span><code>etcdctl<span class="w"> </span>get<span class="w"> </span>--prefix<span class="w"> </span>/registry/external-secrets.io/<span class="w"> </span>--print-value-only<span class="w"> </span><span class="se">\</span>
@@ -5469,7 +6060,7 @@ ensure CRDs are installed first
 </code></pre></div>
 <p>Every line with <code>v1beta1</code> is a remnant. <code>v1alpha1</code> lines for <code>PushSecret</code> and <code>ClusterPushSecret</code> are expected. <code>/registry</code> is the default key prefix of the API server; this check does not work when these resources are encrypted at rest.</p>
 <p>If you can not reach etcd, as on most managed clusters, skip this check and migrate. The migration is safe to run when there is nothing left to migrate.</p>
-<h3 id="migrate-the-stored-objects">Migrate the stored objects</h3>
+<h4 id="migrate-the-stored-objects">Migrate the stored objects</h4>
 <p>Every write through the API persists the object in the current storage version, <code>v1</code>. Write each object back unchanged:</p>
 <div class="highlight"><pre><span></span><code><span class="k">for</span><span class="w"> </span>kind<span class="w"> </span><span class="k">in</span><span class="w"> </span>externalsecrets<span class="w"> </span>clusterexternalsecrets<span class="w"> </span>secretstores<span class="w"> </span>clustersecretstores<span class="p">;</span><span class="w"> </span><span class="k">do</span>
 <span class="w">  </span>kubectl<span class="w"> </span>get<span class="w"> </span><span class="s2">&quot;</span><span class="si">${</span><span class="nv">kind</span><span class="si">}</span><span class="s2">.external-secrets.io&quot;</span><span class="w"> </span>--all-namespaces<span class="w"> </span>-o<span class="w"> </span>json<span class="w"> </span><span class="p">|</span><span class="w"> </span>kubectl<span class="w"> </span>replace<span class="w"> </span>-f<span class="w"> </span>-
@@ -5488,6 +6079,267 @@ ensure CRDs are installed first
 <span class="k">done</span>
 </code></pre></div>
 <p>Run the command of <a href="#which-case-applies-to-you">Which case applies to you</a> again. Every CRD must now show <code>storedVersions=["v1"]</code>. You can upgrade to 3.0.</p>
+<h2 id="tls-changes">TLS changes</h2>
+<p>This section covers the TLS changes in ESO 3.0. The controller, webhook, and certcontroller now share TLS configuration and validation. Unset TLS settings use the defaults of the Go toolchain used to build ESO rather than an ESO-maintained security profile.</p>
+<p><strong>Using Go's default minimum is not itself a new behavior.</strong> The breaking change is rejecting explicit TLS 1.0/1.1 minimums.</p>
+<h3 id="which-connections-are-affected">Which connections are affected?</h3>
+<ul>
+<li>The webhook HTTPS listener, which always uses TLS.</li>
+<li>The controller, webhook, and certcontroller metrics listeners when <code>--metrics-secure=true</code>.</li>
+</ul>
+<p>These changes do <strong>not</strong> enable HTTPS for metrics automatically. There are no CRD or stored Secret migrations associated with this TLS cleanup, only a deployer configuration change.</p>
+<h3 id="minimum-tls-version">Minimum TLS version</h3>
+<table>
+<thead>
+<tr>
+<th>Configuration</th>
+<th>ESO 3.0 behavior</th>
+<th>Required action</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Minimum omitted or empty</td>
+<td>Uses Go's default minimum, currently TLS 1.2.</td>
+<td>None.</td>
+</tr>
+<tr>
+<td>Explicit <code>1.2</code> or <code>1.3</code></td>
+<td>Remains supported as a user override.</td>
+<td>Keep it if your security policy requires an explicit minimum; otherwise remove it to follow Go defaults.</td>
+</tr>
+<tr>
+<td>Explicit <code>1.0</code> or <code>1.1</code></td>
+<td>Every component fails startup, including those serving metrics over plain HTTP.</td>
+<td>Remove the override or replace it with <code>1.2</code> or <code>1.3</code>. Upgrade clients that cannot use TLS 1.2 or newer.</td>
+</tr>
+</tbody>
+</table>
+<p>An unset minimum does not force TLS 1.3: Go can negotiate TLS 1.2 or TLS 1.3 with a compatible client. Future ESO builds can inherit changes to Go's defaults. There is no legacy TLS compatibility flag.</p>
+<h3 id="helm-installations">Helm installations</h3>
+<p>Check all three minimum-version settings:</p>
+<ul>
+<li><code>tls.minVersion</code>: the global setting.</li>
+<li><code>webhook.tls.minVersion</code>: the webhook override.</li>
+<li><code>certController.tls.minVersion</code>: the certcontroller override.</li>
+</ul>
+<p>To follow Go's default minimum for every component:</p>
+<div class="highlight"><pre><span></span><code><span class="nt">tls</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">minVersion</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;&quot;</span>
+<span class="nt">webhook</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">tls</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">minVersion</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;&quot;</span>
+<span class="nt">certController</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">tls</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">minVersion</span><span class="p">:</span><span class="w"> </span><span class="s">&quot;&quot;</span>
+</code></pre></div>
+<p>An empty component override inherits the global value; it does not bypass a nonempty global minimum. Check <code>extraArgs</code>, <code>webhook.extraArgs</code>, and <code>certController.extraArgs</code> too, and remove any legacy <code>tls-min-version</code> arguments. Updating only the global value does not fix a legacy component override.</p>
+<p>The chart refuses <code>1.0</code> and <code>1.1</code> in these three values when it renders the component that uses them, so <code>helm upgrade</code> stops before anything is applied. A disabled webhook or certificate controller does not check its value, so enabling it later can make <code>helm upgrade</code> fail.
+It does not inspect <code>extraArgs</code>: a legacy value passed there stops the component at startup instead.</p>
+<h3 id="manifests-and-cli-installations">Manifests and CLI installations</h3>
+<p>Remove <code>--tls-min-version=1.0</code> and <code>--tls-min-version=1.1</code> from container arguments. Either omit the flag to use Go defaults or explicitly select <code>--tls-min-version=1.2</code> or <code>--tls-min-version=1.3</code>.</p>
+<p>Before selecting TLS 1.3 only, verify that every connecting client supports it, including the Kubernetes API server for webhook requests and monitoring clients for HTTPS metrics.</p>
+<h3 id="cipher-suites">Cipher suites</h3>
+<p>Custom cipher lists need no change. Go's insecure cipher suites remain unsupported. If a cipher name is rejected, choose from <a href="https://pkg.go.dev/crypto/tls#CipherSuites"><code>tls.CipherSuites()</code></a> or use Go defaults.</p>
+<h3 id="curve-preferences-and-go-integrations">Curve preferences and Go integrations</h3>
+<p>Existing curve names, P-curve aliases, and supported decimal CurveIDs remain accepted. Blank entries are ignored. You do not need to rewrite these settings for the centralization. An unset <code>--tls-curve-preferences</code> uses Go's default key exchanges; Go determines preference order even when a list is supplied.</p>
+<p>For Go integrations, the exported <code>runtime/esutils.ParseCurvePreferences</code> helper has been removed. Command-line TLS parsing now lives inside the controller command. Integrations that imported that helper must configure their own <code>tls.Config.CurvePreferences</code>, using <code>crypto/tls</code> constants where possible.</p>
+<h3 id="provider-client-tls-defaults">Provider client TLS defaults</h3>
+<p>Provider clients no longer explicitly set <code>MinVersion: tls.VersionTLS12</code> where it duplicates Go's or the SDK's default. With the current Go toolchain, the default minimum remains TLS 1.2, so this cleanup requires no provider configuration changes. Future builds can inherit stricter defaults rather than retaining a hardcoded TLS 1.2 minimum.</p>
+<p>Custom CA bundles, client certificates, certificate-verification options, proxies, and HTTP/2 settings are preserved. Empty TLS configuration objects are retained where removing them could change HTTP/2 negotiation. Explicit stricter requirements, such as Cloud.ru's TLS 1.3 minimum, are unchanged.</p>
+<p>The serving TLS flags described above do not configure outbound provider clients. OIDC token-exchange code and the shared HTTP transport helper are unchanged by this provider cleanup.</p>
+<h3 id="upgrade-checklist">Upgrade checklist</h3>
+<ol>
+<li>Inspect rendered arguments for all three deployments, not just the global Helm values.</li>
+<li>Remove or replace TLS 1.0/1.1 minimums before upgrading.</li>
+<li>Confirm that webhook and HTTPS metrics clients support the resulting TLS settings.</li>
+<li>After rollout, check startup logs, webhook admission requests, and HTTPS metrics scrapes. Invalid TLS settings can prevent an affected component from starting.</li>
+</ol>
+<p>See the <a href="../../api/controller-options/#serving-tls-policy">serving TLS policy</a> for the supported configuration.</p>
+<h2 id="clusterexternalsecret-finalizers-changes">ClusterExternalSecret finalizers changes</h2>
+<p>Since v0.20.0 the controller set two finalizers:</p>
+<table>
+<thead>
+<tr>
+<th>Finalizer</th>
+<th>Set on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>externalsecrets.external-secrets.io/ces-&lt;name&gt;</code></td>
+<td>Every namespace selected by the <code>ClusterExternalSecret</code> called <code>&lt;name&gt;</code>. A long name is shortened.</td>
+</tr>
+<tr>
+<td><code>externalsecrets.external-secrets.io/clusterexternalsecret-cleanup</code></td>
+<td>Every <code>ClusterExternalSecret</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>Release 3.0 no longer sets them. The namespace finalizer did not prevent the error it was added for, and a namespace that carried it stayed in <code>Terminating</code> whenever the controller was not there to remove it. See <a href="https://github.com/external-secrets/external-secrets/issues/7368">#7368</a>.</p>
+<h3 id="what-changes">What changes</h3>
+<ul>
+<li>Deleting a <code>ClusterExternalSecret</code> no longer waits for the controller. Kubernetes garbage collection deletes its <code>ExternalSecret</code>s through their owner reference. A delete that fails is retried and logged by <code>kube-controller-manager</code>, not by External Secrets Operator.</li>
+<li><code>kubectl delete clusterexternalsecret &lt;name&gt; --cascade=orphan</code> keeps every <code>ExternalSecret</code>. Before 3.0 the controller deleted some of them.</li>
+<li>Deleting a namespace only waits for the ExternalSecret finalizers, not the ClusterExternalSecret's finalizers. Other finalizers from other sources still apply.</li>
+<li>The controller finds the <code>ExternalSecret</code>s to delete by their owner reference, no longer by <code>status.provisionedNamespaces</code>. When a namespace is not selected anymore, or when <code>externalSecretName</code> changes, every <code>ExternalSecret</code> that the <code>ClusterExternalSecret</code> owns and no longer wants is deleted, including the ones its status did not list.</li>
+<li>A failed deletion of an outdated <code>ExternalSecret</code> is reported in <code>status.failedNamespaces</code> and retried with error backoff, independently of <code>refreshTime</code> (including <code>0</code>). Creation and updates for that CES are skipped in affected namespaces until deletion is accepted or the obsolete child is already absent; other namespaces and CES objects still reconcile. This does not wait for finalizers or garbage collection to finish.</li>
+<li>A namespace deleted while the controller creates an <code>ExternalSecret</code> or its target in it is no longer reported as a failure: no error is logged, the namespace is not added to <code>status.failedNamespaces</code>, and the <code>ExternalSecret</code> is not set to <code>Ready=False</code>.</li>
+</ul>
+<h3 id="cleanup-finalizers-explained">Cleanup finalizers explained</h3>
+<p>Since v0.20.0 the controller set two finalizers:</p>
+<table>
+<thead>
+<tr>
+<th>Finalizer</th>
+<th>Set on</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>externalsecrets.external-secrets.io/ces-&lt;name&gt;</code></td>
+<td>Every namespace selected by the <code>ClusterExternalSecret</code> called <code>&lt;name&gt;</code>. A long name is shortened.</td>
+</tr>
+<tr>
+<td><code>externalsecrets.external-secrets.io/clusterexternalsecret-cleanup</code></td>
+<td>Every <code>ClusterExternalSecret</code>.</td>
+</tr>
+</tbody>
+</table>
+<p>The namespace finalizer did not prevent the error it was added for, and a namespace that carried it stayed in <code>Terminating</code> whenever the controller was not there to remove it. See <a href="https://github.com/external-secrets/external-secrets/issues/7368">#7368</a>.</p>
+<p>Releases 3.X no longer set these finalizers.</p>
+<div class="admonition warning">
+<p class="admonition-title">If you write the RBAC of the controller yourself</p>
+<p>Grant <code>patch</code> on namespaces until 4.0 if you also run <code>ClusterExternalSecrets</code> to allow the removal of such finalizers.
+Without <code>patch</code>, the removal of a finalizer from a namespace fails, and is logged and retried.</p>
+</div>
+<p>For the 3.X releases, if <code>processClusterExternalSecret</code> is <code>true</code> (the default):</p>
+<ul>
+<li>the chart grants <code>patch</code> on namespaces.</li>
+<li>ESO removes the finalizers on namespaces (whether the <code>ClusterExternalSecret</code> that set them still exists or not) that were set before 3.0 release. When doing so, it logs the removal with the name of the namespace processed.</li>
+<li>ESO removes the finalizer on <code>ClusterExternalSecrets</code> that were set before 3.0 release. When doing so, it logs the removal with the name of <code>ClusterExternalSecret</code> processed.</li>
+<li>ESO processes <code>ClusterExternalSecrets</code>.</li>
+</ul>
+<p>With <code>processClusterExternalSecret: false</code> or <code>scopedRBAC: true</code>, the processing of <code>ClusterExternalSecret</code> is off. No finalizer is removed (that includes namespace finalizers) automatically.
+In this case, check if there are remnants on any of your <code>ClusterExternalSecrets</code> or <code>namespaces</code>.</p>
+<div class="highlight"><pre><span></span><code>kubectl<span class="w"> </span>get<span class="w"> </span>namespaces<span class="w"> </span>-o<span class="w"> </span>custom-columns<span class="o">=</span>NAME:.metadata.name,FINALIZERS:.metadata.finalizers<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">&#39;externalsecrets.external-secrets.io/ces-&#39;</span>
+kubectl<span class="w"> </span>get<span class="w"> </span>clusterexternalsecrets<span class="w"> </span>-o<span class="w"> </span>custom-columns<span class="o">=</span>NAME:.metadata.name,FINALIZERS:.metadata.finalizers<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span><span class="s1">&#39;externalsecrets.external-secrets.io/clusterexternalsecret-cleanup&#39;</span>
+</code></pre></div>
+<p>No output means that nothing is left, work is done.</p>
+<p>If there are some, remove them by hand:</p>
+<div class="admonition note">
+<p class="admonition-title">Note</p>
+<p>This shows the finalizers, then use the zero-based index of the one to remove in both <code>path</code> values below (the examples assume index <code>0</code>).
+The <code>test</code> operation makes the patch fail when that index holds another finalizer.
+Replace 0 with the index for the ESO finalizer if ESO does not have its finalizer in index 0 in the following commands.</p>
+</div>
+<div class="highlight"><pre><span></span><code><span class="c1"># Removing ESO&#39;s finalizer on a namespace</span>
+kubectl<span class="w"> </span>get<span class="w"> </span>namespace<span class="w"> </span>&lt;namespace&gt;<span class="w"> </span>-o<span class="w"> </span><span class="nv">jsonpath</span><span class="o">=</span><span class="s1">&#39;{.metadata.finalizers}&#39;</span>
+kubectl<span class="w"> </span>patch<span class="w"> </span>namespace<span class="w"> </span>&lt;namespace&gt;<span class="w"> </span>--type<span class="o">=</span>json<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-p<span class="o">=</span><span class="s1">&#39;[{&quot;op&quot;:&quot;test&quot;,&quot;path&quot;:&quot;/metadata/finalizers/0&quot;,&quot;value&quot;:&quot;externalsecrets.external-secrets.io/ces-&lt;name&gt;&quot;},{&quot;op&quot;:&quot;remove&quot;,&quot;path&quot;:&quot;/metadata/finalizers/0&quot;}]&#39;</span>
+<span class="c1"># Removing ESO&#39;s finalizer on a ClusterExternalSecret</span>
+kubectl<span class="w"> </span>get<span class="w"> </span>clusterexternalsecret<span class="w"> </span>&lt;name&gt;<span class="w"> </span>-o<span class="w"> </span><span class="nv">jsonpath</span><span class="o">=</span><span class="s1">&#39;{.metadata.finalizers}&#39;</span>
+kubectl<span class="w"> </span>patch<span class="w"> </span>clusterexternalsecret<span class="w"> </span>&lt;name&gt;<span class="w"> </span>--type<span class="o">=</span>json<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-p<span class="o">=</span><span class="s1">&#39;[{&quot;op&quot;:&quot;test&quot;,&quot;path&quot;:&quot;/metadata/finalizers/0&quot;,&quot;value&quot;:&quot;externalsecrets.external-secrets.io/clusterexternalsecret-cleanup&quot;},{&quot;op&quot;:&quot;remove&quot;,&quot;path&quot;:&quot;/metadata/finalizers/0&quot;}]&#39;</span>
+</code></pre></div>
+<h2 id="rbac-changes-for-your-users">RBAC changes for your users</h2>
+<p><code>SecretStore</code> or a generator can make the controller connect to an endpoint and authenticate with a credential, both chosen by its author.
+With some providers that credential is the identity of the controller itself. Writing them is (and always has been) an administrative permission, see the <a href="../threat-model/#c02-least-privilege-rbac">threat model</a>.</p>
+<p>The chart creates roles for the users of External Secrets Operator, and aggregates them to the Kubernetes <code>view</code>, <code>edit</code> and <code>admin</code> ClusterRoles. Release 3.0 splits the role for writes in two.
+The role names below start with the full name of your release, <code>external-secrets</code> by default.</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Write access in 2.x</th>
+<th>Write access in 3.0</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>external-secrets-edit</code>, aggregated to <code>edit</code> and <code>admin</code></td>
+<td><code>ExternalSecret</code>, <code>PushSecret</code>, <code>SecretStore</code>, <code>ClusterSecretStore</code>, <code>ClusterPushSecret</code>, the generators, <code>ClusterGenerator</code>, <code>GeneratorState</code></td>
+<td><code>ExternalSecret</code>, <code>PushSecret</code></td>
+</tr>
+<tr>
+<td><code>external-secrets-platform-admin</code>, new, not aggregated, bound to nobody</td>
+<td></td>
+<td><code>SecretStore</code>, <code>ClusterSecretStore</code>, <code>ClusterExternalSecret</code>, <code>ClusterPushSecret</code>, the generators, <code>ClusterGenerator</code>, and <code>patch</code> and <code>delete</code> on <code>GeneratorState</code></td>
+</tr>
+</tbody>
+</table>
+<p>Read access does not change: <code>external-secrets-view</code> is still aggregated to <code>view</code>, <code>edit</code> and <code>admin</code>.</p>
+<h3 id="what-happens-when-you-upgrade">What happens when you upgrade</h3>
+<ul>
+<li>Existing objects are not deleted or changed. The controller has its own role and keeps reconciling them.</li>
+<li><code>cluster-admin</code> is not affected.</li>
+<li>
+<p>Every other user, pipeline or controller that got its access through <code>edit</code>, <code>admin</code> or a binding to <code>external-secrets-edit</code> is denied when it creates, changes or deletes one of the resources that moved:</p>
+<div class="highlight"><pre><span></span><code>Error from server (Forbidden): error when creating &quot;store.yaml&quot;: secretstores.external-secrets.io is forbidden: User &quot;jane&quot; cannot create resource &quot;secretstores&quot; in API group &quot;external-secrets.io&quot; in the namespace &quot;team-a&quot;
+</code></pre></div>
+</li>
+<li>
+<p>Deletes are denied too. A user can no longer uninstall a Helm release that contains a <code>SecretStore</code> or a generator, nor let a GitOps tool prune one. Depending on the tool, one denied object fails the whole sync.</p>
+</li>
+<li>A namespace admin can no longer delete a <code>GeneratorState</code> or remove its finalizer. No role of the chart lets a user create one anymore. See <a href="../security-best-practices/#generatorstate-is-an-admin-resource">GeneratorState is an admin resource</a>.</li>
+<li>The access through <code>edit</code> and <code>admin</code> is only removed once every release in the cluster runs 3.0. Kubernetes adds up the rules of all the ClusterRoles aggregated to them: a second release that still runs 2.x keeps granting everything.</li>
+<li>
+<p>Whoever installs the chart must hold the permissions of the roles it creates. <code>external-secrets-platform-admin</code> adds <code>create</code>, <code>delete</code> and <code>deletecollection</code> on <code>clusterexternalsecrets</code> to them. An installer that is not <code>cluster-admin</code> and lacks them fails with:</p>
+<div class="highlight"><pre><span></span><code>clusterroles.rbac.authorization.k8s.io &quot;external-secrets-platform-admin&quot; is forbidden: user &quot;deployer&quot; (groups=[&quot;system:authenticated&quot;]) is attempting to grant RBAC permissions not currently held:
+{APIGroups:[&quot;external-secrets.io&quot;], Resources:[&quot;clusterexternalsecrets&quot;], Verbs:[&quot;create&quot; &quot;delete&quot; &quot;deletecollection&quot;]}
+</code></pre></div>
+</li>
+</ul>
+<h3 id="find-out-who-is-affected">Find out who is affected</h3>
+<p>Do this on your current 2.x release. List the bindings to the roles that lose access:</p>
+<div class="highlight"><pre><span></span><code><span class="c1"># The full name of your release. A release named &quot;eso&quot; gives &quot;eso-external-secrets&quot;.</span>
+<span class="nv">FULLNAME</span><span class="o">=</span>external-secrets
+kubectl<span class="w"> </span>get<span class="w"> </span>rolebindings,clusterrolebindings<span class="w"> </span>--all-namespaces<span class="w"> </span>-o<span class="w"> </span>json<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="p">|</span><span class="w"> </span>jq<span class="w"> </span>-r<span class="w"> </span>--arg<span class="w"> </span>edit<span class="w"> </span><span class="s2">&quot;</span><span class="nv">$FULLNAME</span><span class="s2">-edit&quot;</span><span class="w"> </span><span class="s1">&#39;.items[] | select(.roleRef.name | IN(&quot;edit&quot;, &quot;admin&quot;, $edit))</span>
+<span class="s1">      | &quot;\(.kind) \(.metadata.namespace // &quot;-&quot;)/\(.metadata.name) -&gt; \(.roleRef.name): \([.subjects[]? | [.kind, .namespace, .name | values] | join(&quot;/&quot;)] | join(&quot;, &quot;))&quot;&#39;</span>
+</code></pre></div>
+<p>A ServiceAccount is printed with its own namespace, like <code>ServiceAccount/ci-system/ci</code>. It can differ from the namespace of the binding.</p>
+<p>The command does not know the ClusterRoles that you created yourself. If one of them aggregates the same roles as <code>edit</code> or <code>admin</code>, add its name to the list: its subjects are affected too.</p>
+<p>A subject listed there is only affected if it writes one of the resources that moved. Your GitOps repositories and your audit logs tell you which ones do. To list what a subject is allowed to do on the resources of External Secrets Operator:</p>
+<div class="highlight"><pre><span></span><code>kubectl<span class="w"> </span>auth<span class="w"> </span>can-i<span class="w"> </span>--list<span class="w"> </span>-n<span class="w"> </span>&lt;namespace&gt;<span class="w"> </span>--as<span class="o">=</span>&lt;user&gt;<span class="w"> </span>--as-group<span class="o">=</span>&lt;group&gt;<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;external-secrets\.io|^[^ ]*\*&#39;</span>
+kubectl<span class="w"> </span>auth<span class="w"> </span>can-i<span class="w"> </span>--list<span class="w"> </span>-n<span class="w"> </span>&lt;namespace&gt;<span class="w"> </span>--as<span class="o">=</span>system:serviceaccount:&lt;sa-namespace&gt;:&lt;sa-name&gt;<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;external-secrets\.io|^[^ ]*\*&#39;</span>
+</code></pre></div>
+<p><code>--as</code> does not carry the groups of a user: add one <code>--as-group</code> for each of their groups.
+A line with a <code>*</code> in its resource, like <code>*.*</code>, does not come from the chart: that subject has a role with wildcards, and keeps the access it gives.</p>
+<h3 id="grant-access-again">Grant access again</h3>
+<p>Create your own roles and bindings before the upgrade: they work on 2.x and on 3.0. <code>external-secrets-platform-admin</code> only exists once 3.0 is installed.</p>
+<ul>
+<li><strong>Subjects that only write <code>ExternalSecret</code> and <code>PushSecret</code></strong>: nothing to do.</li>
+<li><strong>Platform administrators that are not <code>cluster-admin</code></strong>: bind them to <code>external-secrets-platform-admin</code> and to <code>external-secrets-edit</code> (to manage the ExternalSecrets/PushSecrets) after the upgrade.</li>
+<li><strong>Users that wrote their own <code>SecretStore</code></strong>: create it for them, with a credential that only reaches their own secrets. Do not replace it with a shared <code>ClusterSecretStore</code> without <code>conditions</code>! If misconfigured, multiple namespaces could read what its credential can read!</li>
+<li><strong>Users that wrote their own generators</strong>: create the generators for them. One <a href="../../api/generator/cluster/"><code>ClusterGenerator</code></a> serves every namespace, and cannot be limited to some of them. Use it for the kinds that hold no credential, like <code>Password</code>, <code>UUID</code> and <code>SSHKey</code>.
+  If only one namespace may use a generator, create the namespaced kind in that namespace. The users reference either one from their <code>ExternalSecret</code>.</li>
+</ul>
+<div class="admonition danger">
+<p class="admonition-title">Do not bind <code>external-secrets-platform-admin</code> to low privileged users</p>
+<p>It includes <code>SecretStore</code>, the <code>Webhook</code> generator and <code>GeneratorState</code>. Each of them makes the controller connect to an endpoint that its author chooses, and some providers authenticate with the identity of the controller.
+Make sure to read the <a href="../threat-model/#controls">threat model</a> if you do.</p>
+<p>A label can also grant this role, without any binding. The chart sets <code>commonLabels</code> on every role it creates, this one included.
+Do not put a label there that aggregates roles to another ClusterRole, like <code>rbac.authorization.k8s.io/aggregate-to-edit</code>: every subject bound to that ClusterRole would get the rules of <code>external-secrets-platform-admin</code>.</p>
+</div>
+<h3 id="scoped-installs">Scoped installs</h3>
+<p>With <code>scopedRBAC: true</code> the chart creates Roles in the scoped namespace instead of ClusterRoles. Kubernetes only aggregates ClusterRoles, so these Roles were never part of <code>edit</code> and <code>admin</code>, in 2.x as in 3.0.</p>
+<h3 id="check-after-you-upgrade">Check after you upgrade</h3>
+<p>List again what a user of a namespace is allowed to do:</p>
+<div class="highlight"><pre><span></span><code>kubectl<span class="w"> </span>auth<span class="w"> </span>can-i<span class="w"> </span>--list<span class="w"> </span>-n<span class="w"> </span>&lt;namespace&gt;<span class="w"> </span>--as<span class="o">=</span>&lt;user&gt;<span class="w"> </span>--as-group<span class="o">=</span>&lt;group&gt;<span class="w"> </span><span class="p">|</span><span class="w"> </span>grep<span class="w"> </span>-E<span class="w"> </span><span class="s1">&#39;external-secrets\.io|^[^ ]*\*&#39;</span>
+</code></pre></div>
+<p>Apart from the lines with a <code>*</code>, only <code>externalsecrets</code> and <code>pushsecrets</code> may show more than <code>get</code>, <code>list</code> and <code>watch</code>.
+If another resource does, you will need to find the role and the bindings.</p>
+<p>Analyse the combination for your environment (based on previous helm chart value configurations).</p>
+<p>For example, if you want to audit the access to <code>SecretStores</code>, you might want to start by listing the <code>ClusterRoles</code> that grant it:</p>
+<div class="highlight"><pre><span></span><code>kubectl<span class="w"> </span>get<span class="w"> </span>clusterroles<span class="w"> </span>-o<span class="w"> </span>json<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span><span class="p">|</span><span class="w"> </span>jq<span class="w"> </span>-r<span class="w"> </span><span class="s1">&#39;.items[] | select(any(.rules[]?; (.resources // [] | index(&quot;secretstores&quot;)) and (.verbs - [&quot;get&quot;, &quot;list&quot;, &quot;watch&quot;] | length &gt; 0))) | .metadata.name&#39;</span>
+</code></pre></div>
+<p><code>external-secrets-controller</code> and <code>external-secrets-platform-admin</code> are expected in that list. <code>edit</code> or <code>admin</code> is listed when another ClusterRole is still aggregated to it. Such ClusterRole will be listed too.</p>
+<p>These might come from another release of the chart that still runs 2.x, or a role that does not come from the chart.
+If only these two are listed, a binding gives one of them to this user, or a Role of the namespace grants the access.</p>
 
 
 
